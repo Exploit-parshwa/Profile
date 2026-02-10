@@ -1,15 +1,6 @@
 # Profile
 
-Hi, I’m Parshwa Kalantre <div align="center"> <a href="mailto:parshwakalantre33@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/parshwa-kalantre-7292b5344/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://x.com/Parshwa_14">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-</div>
+Hi, I’m Parshwa Kalantre 
 # Cyber Security | Systems & App Builder | Tech Explorer
 
 I work at the intersection of security, software, and problem-solving.
@@ -46,11 +37,23 @@ If it’s about security, systems, apps, or bold ideas I’m in
   <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,aws" /><br>
   <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,mongodb,mysql" /><br>
   <img src="https://skillicons.dev/icons?i=unreal,blender,terraform,kubernetes" />
-</div>                                                                                                                                                                           
+</div> 
 <hr>
 
+<div align="center"> <a href="mailto:parshwakalantre33@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/parshwa-kalantre-7292b5344/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/Parshwa_14">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+</div>
+<hr>
 <h2 align="center">🔥 Development Activity & Consistency</h2>
-<p align="center"><sub>Measured by consistency, not hype.</sub></p>                                                                                                                                             <div align="center">
+<p align="center"><sub>Measured by consistency, not hype.</sub></p>   
+<div align="center">
 <!-- Activity Graph -->
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Exploit-parshwa&bg_color=0d1117&color=58A6FF&line=F97316&point=FFFFFF&area=true&hide_border=false" />
 <br><br>
