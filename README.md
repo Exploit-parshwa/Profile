@@ -1,7 +1,23 @@
-# Profile
+<h1 align="center" style="
+  font-weight: 900;
+  font-size: 42px;
+  background: linear-gradient(90deg, #ff0000, #6a00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+">
+  Hi, I’m Parshwa Kalantre 👋
+</h1>
 
-Hi, I’m Parshwa Kalantre 
-# Cyber Security | Systems & App Builder | Tech Explorer
+<p align="center" style="
+  color: #9ca3af;
+  font-size: 18px;
+  font-weight: 600;
+">
+  🚀 Developer &nbsp;|&nbsp; 💻 Tech Enthusiast &nbsp;|&nbsp; 🛡️ Cyber Security &nbsp;|&nbsp; 🔥 Learning Everyday
+</p>
+
+<hr style="border: 1px solid #ff0000; width: 65%; margin: 20px auto;">
 
 I work at the intersection of security, software, and problem-solving.
 I like breaking systems to understand them — and rebuilding them better.
