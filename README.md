@@ -50,4 +50,10 @@ If it’s about security, systems, apps, or bold ideas — I’m in
 
 </div>
 
-<div align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Exploit-parshwa&show_icons=true&theme=tokyonight" /> <br> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Exploit-parshwa&theme=tokyonight" /> </div>
+<h2 align="center">⚡ Cyber Ops • GitHub Activity</h2>
+
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Exploit-parshwa&show_icons=true&theme=tokyonight&hide_border=true&title_color=00E7FF&icon_color=00E7FF&text_color=E6E6E6&bg_color=0D1117" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Exploit-parshwa&theme=tokyonight&hide_border=true&ring=00E7FF&fire=FF6A00&currStreakLabel=00E7FF&background=0D1117" />
+</div>
+
