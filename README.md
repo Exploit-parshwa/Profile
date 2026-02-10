@@ -1,1 +1,42 @@
 # Profile
+
+Hi, I’m Parshwa Kalantre
+
+# Cyber Security | Systems & App Builder | Tech Explorer
+
+I work at the intersection of security, software, and problem-solving.
+I like breaking systems to understand them — and rebuilding them better.
+
+🛠️ What I Do
+Build software, websites, and tools with real-world use cases
+Explore cybersecurity through penetration testing, CTFs, and threat analysis
+Design and develop apps, platforms, and game systems with scalability in mind
+Turn ideas into working products, not just demos
+
+⚙️ Tech Stack & Interests
+Languages: C, C++, Java, Python, JavaScript
+Web & App: HTML, CSS, JS, Full-Stack Concepts, Flutter (Android & iOS)
+
+Cyber Security:
+Penetration Testing
+CTFs & Vulnerability Analysis
+Security Fundamentals & Attack Vectors
+Game & Systems: Unreal Engine 5 (C++ & Blueprints)
+Emerging Areas: Machine Learning, Data Science, AI-driven tools
+
+🧠 How I Think
+I learn by building and testing, not memorizing
+I question systems instead of blindly trusting them
+I prefer depth over noise and execution over talk
+I’m comfortable being uncomfortable — that’s where growth happens
+
+🚀 What I’m Working Toward
+Strong foundation in cybersecurity and advanced systems
+Building high-impact software products
+Collaborating on challenging, meaningful tech projects
+Constantly leveling up — technically and mentally
+🤝 Let’s Connect
+
+Open to collaborations, projects, and serious tech discussions
+
+If it’s about security, systems, apps, or bold ideas — I’m in
