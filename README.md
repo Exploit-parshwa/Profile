@@ -40,3 +40,15 @@ Constantly leveling up — technically and mentally
 Open to collaborations, projects, and serious tech discussions
 
 If it’s about security, systems, apps, or bold ideas — I’m in
+
+
+
+⚙️ Tech Stack & Tools
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,php" /><br>
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,aws" /><br>
+<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,mongodb,mysql" /><br>
+<img src="https://skillicons.dev/icons?i=unreal,blender,terraform,kubernetes" />
+
+</div>
