@@ -1,8 +1,6 @@
 # Profile
 
-Hi, I’m Parshwa Kalantre
-<div align="center">
-<a href="mailto:parshwakalantre33@gmail.com">
+Hi, I’m Parshwa Kalantre <div align="center"> <a href="mailto:parshwakalantre33@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/parshwa-kalantre-7292b5344/">
