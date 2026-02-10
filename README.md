@@ -41,19 +41,21 @@ Open to collaborations, projects, and serious tech discussions
 
 If it’s about security, systems, apps, or bold ideas — I’m in
 
-⚙️ Tech Stack & Tools
 <div align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,php" /><br>
-<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,aws" /><br>
-<img src="https://skillicons.dev/icons?i=flutter,react,nodejs,mongodb,mysql" /><br>
-<img src="https://skillicons.dev/icons?i=unreal,blender,terraform,kubernetes" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,php" /><br>
+  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,aws" /><br>
+  <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,mongodb,mysql" /><br>
+  <img src="https://skillicons.dev/icons?i=unreal,blender,terraform,kubernetes" />
+</div>                                                                                                                                                                                                            <hr>
 
+<h2 align="center">🔥 Development Activity & Consistency</h2>
+<p align="center"><sub>Measured by consistency, not hype.</sub></p>                                                                                                                                             <div align="center">
+<!-- Activity Graph -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Exploit-parshwa&bg_color=0d1117&color=58A6FF&line=F97316&point=FFFFFF&area=true&hide_border=false" />
+<br><br>
+<!-- Stats Row -->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Exploit-parshwa&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Exploit-parshwa&theme=tokyonight&date_format=j%20M%5B%20Y%5D" />
 </div>
-
-<h2 align="center">⚡ Cyber Ops • GitHub Activity</h2>
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Exploit-parshwa&show_icons=true&theme=tokyonight&hide_border=true&title_color=00E7FF&icon_color=00E7FF&text_color=E6E6E6&bg_color=0D1117" />
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Exploit-parshwa&theme=tokyonight&hide_border=true&ring=00E7FF&fire=FF6A00&currStreakLabel=00E7FF&background=0D1117" />
-</div>
+ 
 
