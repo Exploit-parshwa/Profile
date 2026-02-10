@@ -17,20 +17,15 @@ Turn ideas into working products, not just demos
 Languages: C, C++, Java, Python, JavaScript
 Web & App: HTML, CSS, JS, Full-Stack Concepts, Flutter (Android & iOS)
 
-Cyber Security:
-Penetration Testing
-CTFs & Vulnerability Analysis
-Security Fundamentals & Attack Vectors
-Game & Systems: Unreal Engine 5 (C++ & Blueprints)
-Emerging Areas: Machine Learning, Data Science, AI-driven tools
-
 🧠 How I Think
+
 I learn by building and testing, not memorizing
 I question systems instead of blindly trusting them
 I prefer depth over noise and execution over talk
-I’m comfortable being uncomfortable — that’s where growth happens
+I’m comfortable being uncomfortable that’s where growth happens
 
 🚀 What I’m Working Toward
+
 Strong foundation in cybersecurity and advanced systems
 Building high-impact software products
 Collaborating on challenging, meaningful tech projects
