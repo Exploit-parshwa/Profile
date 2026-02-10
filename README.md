@@ -1,7 +1,17 @@
 # Profile
 
 Hi, I’m Parshwa Kalantre
-
+<div align="center">
+<a href="mailto:parshwakalantre33@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/parshwa-kalantre-7292b5344/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/Parshwa_14">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+</div>
 # Cyber Security | Systems & App Builder | Tech Explorer
 
 I work at the intersection of security, software, and problem-solving.
@@ -18,30 +28,28 @@ Languages: C, C++, Java, Python, JavaScript
 Web & App: HTML, CSS, JS, Full-Stack Concepts, Flutter (Android & iOS)
 
 🧠 How I Think
-
 I learn by building and testing, not memorizing
 I question systems instead of blindly trusting them
 I prefer depth over noise and execution over talk
 I’m comfortable being uncomfortable that’s where growth happens
 
 🚀 What I’m Working Toward
-
 Strong foundation in cybersecurity and advanced systems
 Building high-impact software products
 Collaborating on challenging, meaningful tech projects
-Constantly leveling up — technically and mentally
+Constantly leveling up technically and mentally
 🤝 Let’s Connect
 
 Open to collaborations, projects, and serious tech discussions
-
-If it’s about security, systems, apps, or bold ideas — I’m in
+If it’s about security, systems, apps, or bold ideas I’m in
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,php" /><br>
   <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,aws" /><br>
   <img src="https://skillicons.dev/icons?i=flutter,react,nodejs,mongodb,mysql" /><br>
   <img src="https://skillicons.dev/icons?i=unreal,blender,terraform,kubernetes" />
-</div>                                                                                                                                                                                                            <hr>
+</div>                                                                                                                                                                           
+<hr>
 
 <h2 align="center">🔥 Development Activity & Consistency</h2>
 <p align="center"><sub>Measured by consistency, not hype.</sub></p>                                                                                                                                             <div align="center">
